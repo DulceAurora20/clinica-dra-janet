@@ -7,10 +7,13 @@ Naranja #FF7900 · Naranja claro #FFAD42 · Azul hielo #E8F8FC · Blanco #FFFFFF
 
 ============================================================ */
 
+/* Variables globales (custom properties) del tema */
 :root {
 
+/* Indica al navegador que el esquema de color base es claro */
 color-scheme: light;
 
+/* Variables de colores, bordes, sombras, curva de animación, espaciados, radios y tipografía */
 --marino: #003B5C; --medico: #0077A8; --suave: #E8F8FC; --blanco: #FFFFFF; --claro: #E8F8FC; --oscuro: #003B5C;
 
 --borde: rgba(0, 119, 168, .18);
@@ -29,19 +32,27 @@ color-scheme: light;
 
 }
 
+/* Regla universal: incluye padding y borde dentro del ancho/alto total de cada elemento */
 { box-sizing: border-box; }
+
+/* Desplazamiento suave y color de fondo base del documento */
 html { scroll-behavior: smooth; background: var(--blanco); }
 
+/* Estilos base del cuerpo: sin márgenes, fondo transparente, tipografía fluida y altura de línea */
 body { margin: 0; color: var(--oscuro); background: transparent; font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif; font-size: clamp(14px, 1vw + 8px, 17px); line-height: 1.55; }
 
+/* Altura mínima del contenedor raíz y recorte de desbordamiento horizontal en body */
 #root { min-height: 100vh; } body { overflow-x: clip; }
 
+/* Contenedor principal de página en columna flexible que ocupa al menos toda la pantalla */
 .pagina { position: relative; z-index: 1; display: flex; flex-direction: column; min-height: 100vh; }
 
+/* Enlaces y su estado al pasar el cursor */
 a { color: var(--medico); text-decoration: none; transition: color .2s; }
 
 a:hover { color: var(--marino); }
 
+/* Encabezados, párrafos y texto en negrita */
 h1, h2, h3, h4 { margin: .3em 0; color: var(--marino); letter-spacing: -.01em; }
 
 h1 { font-size: clamp(1.7rem, 3.4vw, 3rem); line-height: 1.12; font-weight: 800; }
@@ -50,102 +61,125 @@ h2 { font-size: clamp(1.15rem, 1.8vw, 1.6rem); } p { margin: .4em 0; }
 
 b { color: var(--marino); }
 
+/* Alineación para íconos SVG y contenedores de íconos */
 svg.i { flex: none; vertical-align: middle; } .ico { display: inline-flex; vertical-align: middle; }
 
+/* Color de fondo y texto al seleccionar texto con el cursor */
 ::selection { background: var(--medico); color: #FFFFFF; }
 
 /* ---- Fondo decorativo ---- */
 
+/* Capa fija trasera que no bloquea clics */
 .fondo { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
 
+/* Manchas/luces difuminadas animadas dentro del fondo */
 .fondo span { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; animation: deriva 22s ease-in-out infinite alternate; }
 
+/* Posición, tamaño y color de cada mancha decorativa del fondo */
 .fondo span:nth-child(1) { width: 46vmax; height: 46vmax; right: -14vmax; top: -12vmax; background: rgba(0, 119, 168, .22); }
 
 .fondo span:nth-child(2) { width: 38vmax; height: 38vmax; left: -14vmax; top: 38vh; background: var(--suave); animation-duration: 28s; animation-delay: -6s; }
 
 .fondo span:nth-child(3) { width: 30vmax; height: 30vmax; right: 8vmax; bottom: -16vmax; background: rgba(0, 119, 168, .14); animation-duration: 34s; animation-delay: -12s; }
 
+/* Degradados fijos superior e inferior ("velas") para suavizar los bordes de la pantalla */
 .vela { position: fixed; left: 0; right: 0; z-index: 30; pointer-events: none; height: clamp(70px, 14vh, 140px); }
 
 .vela.arriba { top: 0; opacity: var(--va, 0); background: linear-gradient(var(--blanco) 8%, transparent); }
 
 .vela.abajo { bottom: 0; opacity: var(--vb, 0); background: linear-gradient(transparent, var(--blanco) 92%); }
 
+/* Barra superior de progreso de lectura/desplazamiento */
 .progreso { position: fixed; z-index: 100; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--medico), #00B4D8); transform: scaleX(0); transform-origin: 0 50%; }
 
 /* ---- Cabecera y menú ---- */
 
+/* Contenedor principal de contenido centrada con ancho máximo */
 main { flex: 1; width: 100%; max-width: 1600px; margin: auto; padding: var(--pad); }
 
+/* Animación de entrada y salida de transiciones en main */
 main.in { animation: deslizaEntra .6s var(--e) both; }
 
 main.out { opacity: 0; transform: translateX(calc(var(--dir, 1) * -70px)); transition: opacity .25s ease, transform .3s var(--e); pointer-events: none; }
 
+/* Variables de desplazamiento/opacidad aplicadas a hijos directos de main y elementos revelables (.rv) */
 main > * { opacity: var(--sf, 1); translate: 0 var(--sy, 0px); }
 
 .rv.in { opacity: var(--sf, 1); }
 
+/* Cabecera superior con logo y nombre de marca */
 .header { display: flex; gap: 16px; align-items: center; width: 100%; max-width: 1600px; margin: auto; padding: var(--pad) var(--pad) 12px; animation: baja .7s var(--e) both; }
 
+/* Caja contenedora del logotipo con efecto de brillo diagonal */
 .logo-box { position: relative; overflow: hidden; width: clamp(70px, 8vw, 110px); aspect-ratio: 3/2; display: grid; place-items: center; border-radius: 16px;
 
 background: linear-gradient(135deg, #003B5C, #0077A8); color: #FFFFFF; font-weight: 800; letter-spacing: .08em; box-shadow: var(--sombra); }
 
 .logo-box::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .35) 50%, transparent 65%); transform: translateX(-130%); animation: brillo 5s 1.5s infinite; }
 
+/* Imagen dentro del logo y textos de marca/eslogan */
 .logo-box img { width: 100%; height: 100%; object-fit: cover; }
 
 .brand-name { font-size: clamp(1.3rem, 2.6vw, 2.2rem); font-weight: 800; color: var(--marino); letter-spacing: -.01em; line-height: 1.1; }
 
 .slogan { margin: 2px 0 0; color: var(--oscuro); }
 
+/* Barra de navegación pegajosa (sticky) tipo píldora con efecto cristal (backdrop-filter) */
 .main-nav { position: sticky; top: 10px; z-index: 40; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; width: calc(100% - 2 * var(--pad)); max-width: 1560px; margin: 0 auto; padding: 6px;
 
 background: rgba(255, 255, 255, .68); border: 1px solid var(--borde); border-radius: 999px; box-shadow: var(--sombra);
 
 -webkit-backdrop-filter: blur(16px) saturate(170%); backdrop-filter: blur(16px) saturate(170%); animation: baja .7s .1s var(--e) both; }
 
+/* Enlaces del menú, estado hover y enlace activo (.on) */
 .main-nav a { position: relative; z-index: 1; flex: 1 1 auto; text-align: center; padding: 10px clamp(10px, 2.5vw, 32px); border-radius: 999px; color: var(--marino); font-weight: 600; transition: background .35s var(--e), color .35s, transform .25s; }
 
 .main-nav a:hover { background: var(--suave); transform: translateY(-1px); }
 
 .main-nav a.on, .main-nav a.on:hover { background: none; color: #FFFFFF; }
 
+/* Indicador deslizante detrás del enlace activo del menú */
 .nav-ind { position: absolute; left: 0; top: 0; z-index: 0; border-radius: 999px; pointer-events: none; background: linear-gradient(135deg, var(--medico), #0077A8); box-shadow: 0 8px 18px -8px rgba(0, 119, 168, .9);
 
 transition: transform .55s var(--e), width .55s var(--e), height .55s var(--e), opacity .3s; }
 
+/* Ruta de navegación (breadcrumb) */
 .breadcrumb { margin: 6px 2px; color: var(--oscuro); animation: entra .5s both; }
 
 /* ---- Secciones, tarjetas y botones ---- */
 
+/* Contenedor de sección/bloque (.box) */
 .box { margin: var(--pad) 0; padding: var(--pad); border: 1px solid var(--borde); border-radius: var(--r); background: rgba(232, 248, 252, .82); box-shadow: var(--sombra);
 
 -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 
+/* Tarjeta (.card) y su elevación y cambio de color al pasar el cursor */
 .card { display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid var(--borde); border-radius: 16px; background: rgba(232, 248, 252, .9); color: var(--oscuro);
 
 transition: transform .35s var(--e), box-shadow .35s var(--e), border-color .3s, background .3s; }
 
 .card:hover { transform: translateY(-6px); border-color: rgba(0, 119, 168, .5); background: #FFFFFF; box-shadow: var(--sombra-fuerte); }
 
+/* Ícono de tarjeta y variantes/detalles internos (.link, .tc, .img-box, .der) */
 .card .ic { color: var(--medico); transition: transform .4s var(--e); } .card:hover .ic { transform: scale(1.15) rotate(-6deg); }
 
 .card.link { cursor: pointer; } .card.tc { align-items: center; text-align: center; color: var(--medico); }
 
 .card .img-box { min-height: clamp(110px, 16vh, 170px); } .der { margin-top: auto; text-align: right; color: var(--medico); transition: transform .3s; } .card:hover .der { transform: translateX(6px); }
 
+/* Cuadrículas responsivas de 4 columnas automáticas y de 2 columnas iguales */
 .grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(150px, 18vw, 260px), 1fr)); gap: 14px; margin: 12px 0; }
 
 .cols2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--pad); align-items: center; }
 
+/* Etiquetas (.tag) y insignias/píldoras (.badge) */
 .tag { display: block; font-size: .72em; font-weight: 700; letter-spacing: .08em; color: var(--medico); }
 
 .badge { display: inline-flex; align-items: center; gap: 6px; margin: 3px; padding: 5px 14px; border: 1px solid var(--borde); border-radius: 999px; background: rgba(255, 255, 255, .75); color: var(--marino); font-size: .9em; transition: transform .25s var(--e), background .25s; }
 
 .badge:hover { transform: translateY(-2px) scale(1.03); background: #FFFFFF; }
 
+/* Herencia tipográfica para botones y estilo base de .btn con destello */
 .btn, button { font: inherit; }
 
 .btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 22px; border: 0; border-radius: 999px; cursor: pointer;
@@ -156,10 +190,12 @@ transition: transform .3s var(--e), box-shadow .3s var(--e), background .3s, col
 
 .btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .5) 50%, transparent 70%); transform: translateX(-130%); transition: transform .8s var(--e); }
 
+/* Estados hover y active de .btn */
 .btn:hover { color: #FFFFFF; transform: translateY(-2px); box-shadow: 0 14px 24px -10px rgba(0, 119, 168, .95); } .btn:hover::after { transform: translateX(130%); }
 
 .btn:active { transform: translateY(0) scale(.97); }
 
+/* Variantes de botón: claro, fantasma, fantasma-claro y chip */
 .btn.claro { background: #FFFFFF; color: #003B5C; box-shadow: 0 10px 22px -10px rgba(0, 59, 92, .55); } .btn.claro:hover { color: #003B5C; }
 
 .btn.fantasma { background: transparent; color: var(--medico); box-shadow: inset 0 0 0 1.5px var(--medico); } .btn.fantasma:hover { background: var(--medico); color: #FFFFFF; }
@@ -170,14 +206,18 @@ transition: transform .3s var(--e), box-shadow .3s var(--e), background .3s, col
 
 .btn.chip:hover, .btn.chip.on { background: var(--medico); color: #FFFFFF; }
 
+/* Contenedores de filtros y recomendaciones */
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; } .rec { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
 
 /* ---- Imágenes ---- */
 
+/* Contenedor de imagen con altura adaptable */
 .img-box { position: relative; display: grid; place-items: center; height: 100%; min-height: clamp(130px, 26vh, 300px); padding: 8px; overflow: hidden; border-radius: 14px; background: var(--claro); color: var(--medico); text-align: center; border: 1px solid var(--borde); }
 
+/* Etiqueta flotante dentro de .img-box */
 .img-box > span { position: absolute; left: 8px; bottom: 8px; z-index: 1; padding: 2px 10px; border-radius: 999px; background: rgba(255, 255, 255, .78); color: #003B5C; font-size: .8em; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 
+/* Imagen dentro de .img-box, aparición (.ok), ajuste SVG y zoom al pasar el cursor */
 .img-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; opacity: 0; transform: scale(1.04); transition: opacity .7s var(--e), transform .9s var(--e); }
 
 .img-box img.ok { opacity: 1; transform: none; } .img-box img.svg { object-fit: contain; }
@@ -186,40 +226,51 @@ transition: transform .3s var(--e), box-shadow .3s var(--e), background .3s, col
 
 /* ---- Portada con asistente ---- */
 
+/* Sección principal de portada (.hero) con degradado animado */
 .hero { position: relative; overflow: hidden; margin: var(--pad) 0; padding: calc(var(--pad) * 1.4); border-radius: calc(var(--r) + 8px); color: #FFFFFF; box-shadow: var(--sombra-fuerte);
 
 background: radial-gradient(circle at 15% 15%, rgba(0, 119, 168, .45), transparent 55%), radial-gradient(circle at 90% 90%, rgba(255, 121, 0, .3), transparent 50%), linear-gradient(135deg, rgba(0, 59, 92, .88), rgba(0, 59, 92, .78) 55%, rgba(0, 59, 92, .88)); background-size: 140% 140%; -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); animation: gradiente 14s ease-in-out infinite alternate; }
 
+/* Color blanco para textos destacados dentro de .hero */
 .hero h1, .hero h2, .hero h3, .hero b { color: #FFFFFF; }
 
+/* Figuras circulares flotantes (.blob) en la portada */
 .blob { position: absolute; border-radius: 50%; background: rgba(255, 173, 66, .15); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); border: 1px solid rgba(255, 255, 255, .12); animation: deriva 16s ease-in-out infinite alternate; pointer-events: none; }
 
 .blob.b1 { width: 22vmax; height: 22vmax; left: -6vmax; top: -8vmax; } .blob.b2 { width: 14vmax; height: 14vmax; right: 30%; bottom: -7vmax; animation-delay: -5s; } .blob.b3 { width: 9vmax; height: 9vmax; right: -3vmax; top: 6vmax; animation-delay: -9s; }
 
+/* Rejilla de la portada dividida entre contenido/texto y tarjeta del asistente */
 .hero-assistant-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1.1fr); gap: var(--pad); align-items: stretch; }
 
+/* Columna de texto de la portada y animación escalonada por variable --i */
 .hero-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 12px; }
 
 .hero-text > * { margin: 0; animation: sube .9s var(--e) both; animation-delay: calc(var(--i, 0) * 130ms + 150ms); }
 
 .hero-text p { color: rgba(255, 255, 255, .86); font-size: 1.08em; }
 
+/* Etiqueta tipo píldora (.pill) en la portada */
 .pill { padding: 4px 14px; border: 1px solid rgba(255, 173, 66, .6); border-radius: 999px; background: rgba(255, 121, 0, .2); font-size: .82em; letter-spacing: .05em; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 
+/* Contenedor de imagen flotante en la portada */
 .hero-image-container .img-box { border: 1px solid rgba(255, 255, 255, .35); background: rgba(255, 255, 255, .14); box-shadow: 0 26px 50px -22px rgba(0, 59, 92, .6); animation: flota 7s ease-in-out infinite; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 
+/* Tarjeta del asistente virtual con efecto cristal */
 .assistant-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid rgba(255, 255, 255, .3); border-radius: 22px; background: rgba(255, 255, 255, .13);
 
 box-shadow: 0 26px 50px -22px rgba(0, 59, 92, .6), inset 0 1px 0 rgba(255, 255, 255, .25); -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%); animation: sube 1s .35s var(--e) both; }
 
+/* Encabezado de la tarjeta del asistente e indicador de estado activo (.vivo) */
 .assistant-card h3 { display: flex; align-items: center; gap: 8px; margin: 0; padding: 10px 14px; border-bottom: 1px solid rgba(255, 255, 255, .2); }
 
 .assistant-card h3 .icon-btn { margin-left: auto; }
 
 .vivo { width: 9px; height: 9px; border-radius: 50%; background: #FF7900; box-shadow: 0 0 0 0 rgba(255, 121, 0, .7); animation: pulso 2s infinite; }
 
+/* Cuerpo del asistente: avatar a la izquierda y chat desplazable a la derecha */
 .ac-body { display: flex; flex: 1; gap: 12px; align-items: flex-start; padding: 12px; }
 
+/* Marco del avatar, pulso cuando está activo (.activo) y contenedor #avatar */
 .avatar-frame { flex: none; width: clamp(115px, 13.5vw, 200px); aspect-ratio: 170/200; border-radius: 18px; padding: 3px; background: linear-gradient(160deg, rgba(255, 255, 255, .75), rgba(255, 173, 66, .25)); transition: box-shadow .4s; }
 
 .avatar-frame.activo { animation: aro 1.6s infinite; }
@@ -228,8 +279,10 @@ box-shadow: 0 26px 50px -22px rgba(0, 59, 92, .6), inset 0 1px 0 rgba(255, 255, 
 
 #avatar svg, #avatar img, #avatar canvas { width: 100%; display: block; }
 
+/* Lista de mensajes del chat */
 .chat { display: flex; flex: 1; flex-direction: column; gap: 8px; min-width: 0; max-height: clamp(130px, 26vh, 270px); overflow: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .4) transparent; }
 
+/* Burbujas de mensaje: entrante, propia (.me) y puntos de escribiendo (.escribiendo) */
 .bubble { align-self: flex-start; max-width: 92%; padding: 8px 12px; border-radius: 16px 16px 16px 4px; background: rgba(255, 255, 255, .93); color: var(--oscuro); font-size: .92em; box-shadow: 0 6px 14px -8px rgba(0, 59, 92, .5); transform-origin: 0 100%; animation: pop .45s var(--e) both; }
 
 .bubble.me { align-self: flex-end; border-radius: 16px 16px 4px 16px; background: var(--medico); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, .35); transform-origin: 100% 100%; }
@@ -238,6 +291,7 @@ box-shadow: 0 26px 50px -22px rgba(0, 59, 92, .6), inset 0 1px 0 rgba(255, 255, 
 
 .bubble.escribiendo i:nth-child(2) { animation-delay: .15s; } .bubble.escribiendo i:nth-child(3) { animation-delay: .3s; }
 
+/* Barra inferior de entrada de texto y botones circulares (.icon-btn) */
 .chat-input { display: flex; gap: 8px; padding: 12px; border-top: 1px solid rgba(255, 255, 255, .2); }
 
 .chat-input input { flex: 1; min-width: 0; padding: 11px 16px; border: 1px solid transparent; border-radius: 999px; background: rgba(255, 255, 255, .92); color: var(--oscuro); font: inherit; outline: 0; transition: box-shadow .3s, background .3s; }
@@ -254,20 +308,25 @@ transition: transform .3s var(--e), background .3s; } .icon-btn:hover { backgrou
 
 /* ---- Zona inteligente, secciones internas ---- */
 
+/* Animación de zona de contenido dinámico */
 .zona-contenido { animation: entra .6s var(--e); }
 
+/* Tarjeta horizontal (.sz-card) */
 .sz-card { display: grid; grid-template-columns: minmax(160px, 25%) 1fr; gap: 18px; }
 
+/* Banner promocional o informativo con degradado animado */
 .banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; color: #FFFFFF; border: 0;
 
 background: radial-gradient(circle at 90% 10%, rgba(255, 121, 0, .4), transparent 55%), linear-gradient(135deg, rgba(0, 59, 92, .88), rgba(0, 119, 168, .78)); background-size: 130% 130%; animation: gradiente 12s ease-in-out infinite alternate; }
 
 .banner h2, .banner h3, .banner b { color: #FFFFFF; } .banner p { color: rgba(255, 255, 255, .85); } .banner .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
 
+/* Rejillas para credenciales (.creds) y fases (.phases) */
 .creds { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--pad); } .creds div { display: flex; gap: 12px; align-items: center; } .creds .ico { color: var(--medico); }
 
 .phases { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--pad); }
 
+/* Datos de contacto, formulario (.form) y mensaje de confirmación (.ok-msg) */
 .contact-info p { display: flex; gap: 8px; align-items: center; } .contact-info .ico { color: var(--medico); }
 
 form.form { gap: 10px; } form.form input, form.form textarea { padding: 11px 14px; border: 1px solid var(--borde); border-radius: 12px; background: #FFFFFF; color: var(--oscuro); font: inherit; outline: 0; transition: box-shadow .3s, border-color .3s; }
@@ -276,22 +335,27 @@ form.form input:focus, form.form textarea:focus { border-color: var(--medico); b
 
 .ok-msg { display: flex; gap: 6px; align-items: center; color: #FF7900; animation: pop .4s var(--e); }
 
+/* Ventana modal superpuesta y su caja interior */
 .modal { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 16px; background: rgba(0, 59, 92, .5); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); animation: desvanece .3s both; }
 
 .modal .box { width: 100%; max-width: 520px; margin: 0; background: rgba(255, 255, 255, .96); animation: aparece .45s var(--e) both; }
 
 /* ---- Pie ---- */
 
+/* Pie de página (.footer) en rejilla de 3 columnas con efecto cristal */
 .footer { display: grid; grid-template-columns: 1.3fr 2fr 1fr; gap: var(--pad); width: calc(100% - 2 * var(--pad)); max-width: 1560px; margin: var(--pad) auto; padding: calc(var(--pad) * 1.2); border-radius: var(--r); color: rgba(255, 255, 255, .85); box-shadow: var(--sombra-fuerte);
 
 background: radial-gradient(circle at 10% 0, rgba(0, 180, 216, .35), transparent 50%), rgba(0, 59, 92, .88); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); }
 
+/* Textos y enlaces dentro del pie de página */
 .footer h4 { margin: 0 0 6px; color: #FFFFFF; } .footer p { margin: 2px 0; font-size: .9em; } .footer a { color: #FFFFFF; opacity: .85; border-bottom: 1px solid transparent; transition: opacity .2s, border-color .2s; } .footer a:hover { color: #FFFFFF; opacity: 1; border-color: #FFAD42; }
 
+/* Botones/íconos de redes sociales (.social) en el pie */
 .social { display: flex; gap: 8px; } .social span { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, .3); border-radius: 12px; background: rgba(255, 255, 255, .1);
 
 -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: transform .3s var(--e), background .3s; cursor: pointer; } .social span:hover { background: var(--naranja); transform: translateY(-4px) rotate(-6deg); }
 
+/* Definición de animaciones (@keyframes) */
 @keyframes gradiente { to { background-position: 100% 100%; } }
 
 @keyframes brillo { 45%, 100% { transform: translateX(130%); } }
@@ -304,8 +368,10 @@ background: radial-gradient(circle at 10% 0, rgba(0, 180, 216, .35), transparent
 
 /* ---- Pantallas pequeñas ---- */
 
+/* Adaptación para tabletas/pantallas medianas (hasta 1100px) */
 @media (max-width: 1100px) { .hero-assistant-grid { grid-template-columns: 1fr; } }
 
+/* Adaptación para móviles (hasta 700px) */
 @media (max-width: 700px) {
 
 .hero-assistant-grid, .cols2, .footer, .sz-card { grid-template-columns: 1fr; }
@@ -316,26 +382,29 @@ background: radial-gradient(circle at 10% 0, rgba(0, 180, 216, .35), transparent
 
 }
 
+/* Etiqueta de estado del avatar (.av-estado) y ocultamiento cuando está vacía */
 .av-estado { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 2px 4px; background: rgba(255, 255, 255, .85); text-align: center; font-size: 11px; color: var(--oscuro); }
 
 .av-estado:empty { display: none; }
 
 /* Si el equipo pide menos movimiento, se quitan las animaciones */
-
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } html { scroll-behavior: auto; } .rv { opacity: 1; } }
 
 /* ---- Efectos de ambiente ---- */
 
+/* Lienzo/capa de burbujas y desplazamiento parallax ligado a --scroll */
 .burbujas { position: absolute; inset: 0; width: 100%; height: 100%; }
 
 .fondo span { translate: 0 calc(var(--scroll, 0) * -.05px); }
 
 .blob { translate: 0 calc(var(--scroll, 0) * -.07px); }
 
+/* Luz radial que sigue el cursor (.luz) */
 .luz { position: fixed; z-index: 0; left: 0; top: 0; width: 560px; height: 560px; border-radius: 50%; pointer-events: none; will-change: transform;
 
 background: radial-gradient(circle, rgba(0, 180, 216, .36), rgba(0, 180, 216, .12) 45%, transparent 66%); }
 
+/* Resplandor radial dinámico según posición del cursor (--mx, --my) en tarjetas y cajas */
 .card, .box { position: relative; }
 
 .card::before, .box:not(.banner)::before { content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .35s;
@@ -344,22 +413,26 @@ background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(
 
 .card:hover::before, .box:not(.banner):hover::before { opacity: 1; }
 
+/* Inclinación 3D (.hero-image-container) y efecto de brillo deslizante en el h1 de portada */
 .hero-image-container { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease-out; transform-style: preserve-3d; }
 
 .hero-text h1 { background: linear-gradient(100deg, #FFFFFF 38%, #E8F8FC 50%, #FFFFFF 62%) 100% 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 
 animation: sube .9s var(--e) calc(var(--i, 0) * 130ms + 150ms) both, brilloTexto 9s 2.5s linear infinite; }
 
+/* Sombra interior sutil sobre el marco del avatar */
 .assistant-card .avatar-frame { position: relative; }
 
 .avatar-frame::after { content: ""; position: absolute; inset: 3px; border-radius: 15px; pointer-events: none; box-shadow: inset 0 0 22px rgba(0, 119, 168, .18); }
 
 /* ---- Profundidad en las figuras flotantes ---- */
 
+/* Desenfoque y opacidad leve para dar sensación de profundidad lejana */
 .burbujas.lejos { filter: blur(1.6px); opacity: .85; }
 
 /* ---- Botón de modo oscuro (esquina inferior derecha) ---- */
 
+/* Botón flotante para alternar tema y transición suave al cambiar de tema */
 .tema-btn { position: fixed; z-index: 95; right: 18px; bottom: 18px; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid var(--borde); border-radius: 50%; cursor: pointer;
 
 background: rgba(255, 255, 255, .7); color: var(--medico); box-shadow: var(--sombra); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); transition: transform .4s var(--e), background .3s; }
@@ -370,10 +443,12 @@ html.cambiando *, html.cambiando *::before, html.cambiando *::after { transition
 
 /* ---- Modo oscuro: mismos azules de la paleta sobre fondo marino muy oscuro ---- */
 
+/* Sobrescritura de variables de color para html[data-tema="dark"] */
 html[data-tema="dark"] { color-scheme: dark; --marino: #E8F8FC; --medico: #00B4D8; --suave: #003B5C; --blanco: #003B5C; --claro: #003B5C; --oscuro: #E8F8FC;
 
 --borde: rgba(0, 180, 216, .22); --sombra: 0 14px 34px -18px rgba(0, 59, 92, .75); --sombra-fuerte: 0 22px 44px -16px rgba(0, 59, 92, .8); }
 
+/* Ajustes de fondo, bordes, textos y controles en modo oscuro */
 html[data-tema="dark"] .box { background: rgba(0, 59, 92, .7); }
 
 html[data-tema="dark"] .card { background: rgba(0, 59, 92, .88); } html[data-tema="dark"] .card:hover { background: #003B5C; }
@@ -398,140 +473,4 @@ html[data-tema="dark"] .tema-btn { background: rgba(0, 59, 92, .7); }
 
 html[data-tema="dark"] .btn { color: #003B5C; } html[data-tema="dark"] .btn:hover { color: #003B5C; } html[data-tema="dark"] .btn.claro, html[data-tema="dark"] .btn.claro:hover { color: #003B5C; }
 
-html[data-tema="dark"] .btn.fantasma { color: var(--medico); } html[data-tema="dark"] .btn.fantasma:hover { color: #003B5C; }
-
-html[data-tema="dark"] .btn.chip, html[data-tema="dark"] .btn.chip.on { color: var(--medico); } html[data-tema="dark"] .btn.chip:hover, html[data-tema="dark"] .btn.chip.on { color: #003B5C; }
-
-html[data-tema="dark"] .btn.fantasma-claro, html[data-tema="dark"] .btn.fantasma-claro:hover { color: #FFFFFF; }
-
-html[data-tema="dark"] .burbujas { opacity: 1; }
-
-/* ---- Portada: imagen de fondo a todo el recuadro + tipografía de títulos ---- */
-
-.hero-fondo { position: absolute; inset: 0; z-index: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
-
-.hero-fondo img { position: absolute; left: 0; top: 0; width: 66%; height: 100%; object-fit: cover; object-position: center; -webkit-mask-image: linear-gradient(90deg, transparent 0, #003B5C 14%, #003B5C 84%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #003B5C 14%, #003B5C 84%, transparent 100%); opacity: 0; transition: opacity 1.4s ease; animation: zoomLento 26s ease-in-out infinite alternate; }
-
-.hero-fondo img { filter: grayscale(1) contrast(1.15) brightness(1.05); mix-blend-mode: screen; }
-
-.hero-fondo img.ok { opacity: .42; }
-
-.hero-fondo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 59, 92, .78) 0%, rgba(0, 119, 168, .45) 55%, rgba(0, 119, 168, .35) 100%); }
-
-@keyframes zoomLento { from { transform: scale(1.02); } to { transform: scale(1.1); } }
-
-.hero-text h1, .brand-name { font-family: var(--fuente-titulo); }
-
-.hero-text h1 { font-weight: 800; letter-spacing: -.015em; line-height: 1.1; max-width: none; }
-
-.hero-text p { max-width: 60ch; }
-
-.brand-name { font-weight: 800; letter-spacing: .01em; }
-
-
-/* ===== PALETA BUSCANDO A NEMO: AJUSTE VISUAL ===== */
-
-:root {
-  --naranja: #FF7900;
-  --naranja-claro: #FFAD42;
-}
-
-/* Logo: combinación de océano y naranja */
-.logo-box {
-  background: linear-gradient(135deg, #003B5C 0%, #0077A8 60%, #FF7900 100%);
-}
-
-/* Menú: el elemento seleccionado ahora será naranja */
-.nav-ind {
-  background: linear-gradient(135deg, #FF7900, #FFAD42);
-  box-shadow: 0 8px 18px -8px rgba(255, 121, 0, .8);
-}
-
-/* Portada: azul profundo con presencia de naranja */
-.hero {
-  background:
-    radial-gradient(circle at 12% 15%, rgba(0, 180, 216, .55), transparent 48%),
-    radial-gradient(circle at 85% 15%, rgba(255, 121, 0, .55), transparent 48%),
-    radial-gradient(circle at 90% 90%, rgba(255, 173, 66, .35), transparent 45%),
-    linear-gradient(135deg, #003B5C, #0077A8 65%, #003B5C);
-}
-
-/* Capa sobre la imagen de la portada */
-.hero-fondo::after {
-  background: linear-gradient(
-    90deg,
-    rgba(0, 59, 92, .72) 0%,
-    rgba(0, 119, 168, .42) 48%,
-    rgba(255, 121, 0, .30) 100%
-  );
-}
-
-/* Etiqueta de la portada */
-.pill {
-  background: rgba(255, 121, 0, .28);
-  border-color: #FFAD42;
-}
-
-/* Botones principales */
-.btn {
-  background: linear-gradient(135deg, #FF7900, #FFAD42);
-  box-shadow: 0 8px 18px -8px rgba(255, 121, 0, .8);
-}
-
-.btn:hover {
-  background: linear-gradient(135deg, #FFAD42, #FF7900);
-  box-shadow: 0 14px 24px -10px rgba(255, 121, 0, .8);
-}
-
-/* Botones secundarios */
-.btn.fantasma {
-  color: #FF7900;
-  box-shadow: inset 0 0 0 1.5px #FF7900;
-}
-
-.btn.fantasma:hover {
-  background: #FF7900;
-  color: #FFFFFF;
-}
-
-/* Detalles interactivos */
-.icon-btn.primario {
-  background: #FF7900;
-}
-
-.icon-btn.primario:hover {
-  background: #FFAD42;
-}
-
-/* Tarjetas: acentos naranja al pasar el cursor */
-.card:hover {
-  border-color: rgba(255, 121, 0, .65);
-}
-
-.card .ic {
-  color: #0077A8;
-}
-
-.card:hover .ic {
-  color: #FF7900;
-}
-
-/* Etiquetas y detalles */
-.tag,
-.der {
-  color: #0077A8;
-}
-
-.badge:hover {
-  border-color: #FFAD42;
-}
-
-/* Fondo de las tarjetas */
-.box {
-  background: rgba(232, 248, 252, .88);
-}
-
-/* Enlaces */
-a:hover {
-  color: #FF7900;
-}
+html[data-tema="dark"] .btn.fantasma { color: var(--medico); } html
