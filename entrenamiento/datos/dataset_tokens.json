@@ -1,0 +1,2951 @@
+[
+  {
+    "pregunta": "a que edad puedo comenzar un tratamiento de ortodoncia",
+    "tokens": [
+      "a",
+      "que",
+      "edad",
+      "puedo",
+      "comenzar",
+      "un",
+      "tratamiento",
+      "de",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "a que edad se recomienda realizar una primera valoracion de ortodoncia",
+    "tokens": [
+      "a",
+      "que",
+      "edad",
+      "se",
+      "recomienda",
+      "realizar",
+      "una",
+      "primera",
+      "valoracion",
+      "de",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "a que se refiere el area de operatoria dental en la practica diaria",
+    "tokens": [
+      "a",
+      "que",
+      "se",
+      "refiere",
+      "el",
+      "area",
+      "de",
+      "operatoria",
+      "dental",
+      "en",
+      "la",
+      "practica",
+      "diaria"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cada cuanto tiempo se recomienda realizar una limpieza dental profesional",
+    "tokens": [
+      "cada",
+      "cuanto",
+      "tiempo",
+      "se",
+      "recomienda",
+      "realizar",
+      "una",
+      "limpieza",
+      "dental",
+      "profesional"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cada cuanto tiempo se recomienda una valoracion de las encias",
+    "tokens": [
+      "cada",
+      "cuanto",
+      "tiempo",
+      "se",
+      "recomienda",
+      "una",
+      "valoracion",
+      "de",
+      "las",
+      "encias"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cual es el precio de una limpieza dental",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "precio",
+      "de",
+      "una",
+      "limpieza",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cual es la diferencia principal entre una protesis fija y una removible",
+    "tokens": [
+      "cual",
+      "es",
+      "la",
+      "diferencia",
+      "principal",
+      "entre",
+      "una",
+      "protesis",
+      "fija",
+      "y",
+      "una",
+      "removible"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuales son las areas de atencion odontologica que abarca la practica de la doctora",
+    "tokens": [
+      "cuales",
+      "son",
+      "las",
+      "areas",
+      "de",
+      "atencion",
+      "odontologica",
+      "que",
+      "abarca",
+      "la",
+      "practica",
+      "de",
+      "la",
+      "doctora"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuales son los principales beneficios de la rehabilitacion oral",
+    "tokens": [
+      "cuales",
+      "son",
+      "los",
+      "principales",
+      "beneficios",
+      "de",
+      "la",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuantas consultas necesito para completar el tratamiento",
+    "tokens": [
+      "cuantas",
+      "consultas",
+      "necesito",
+      "para",
+      "completar",
+      "el",
+      "tratamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto cuesta la ortodoncia o los brackets",
+    "tokens": [
+      "cuanto",
+      "cuesta",
+      "la",
+      "ortodoncia",
+      "o",
+      "los",
+      "brackets"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto cuesta un diseno de sonrisa completo",
+    "tokens": [
+      "cuanto",
+      "cuesta",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa",
+      "completo"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto cuesta una protesis dental total o parcial",
+    "tokens": [
+      "cuanto",
+      "cuesta",
+      "una",
+      "protesis",
+      "dental",
+      "total",
+      "o",
+      "parcial"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto cuestan los implantes dentales",
+    "tokens": [
+      "cuanto",
+      "cuestan",
+      "los",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto dura en promedio un tratamiento de ortodoncia",
+    "tokens": [
+      "cuanto",
+      "dura",
+      "en",
+      "promedio",
+      "un",
+      "tratamiento",
+      "de",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto dura una sesion de limpieza dental en el consultorio",
+    "tokens": [
+      "cuanto",
+      "dura",
+      "una",
+      "sesion",
+      "de",
+      "limpieza",
+      "dental",
+      "en",
+      "el",
+      "consultorio"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto duran las carillas dentales",
+    "tokens": [
+      "cuanto",
+      "duran",
+      "las",
+      "carillas",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tarda la elaboracion de una protesis dental personalizada",
+    "tokens": [
+      "cuanto",
+      "tarda",
+      "la",
+      "elaboracion",
+      "de",
+      "una",
+      "protesis",
+      "dental",
+      "personalizada"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo debo usar brackets",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "debo",
+      "usar",
+      "brackets"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo dura un implante dental en la boca",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "dura",
+      "un",
+      "implante",
+      "dental",
+      "en",
+      "la",
+      "boca"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo dura un tratamiento de rehabilitacion oral",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "dura",
+      "un",
+      "tratamiento",
+      "de",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo dura una endodoncia",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "dura",
+      "una",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo puede durar un implante dental",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "puede",
+      "durar",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo pueden mantenerse los resultados de un diseno de sonrisa",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "pueden",
+      "mantenerse",
+      "los",
+      "resultados",
+      "de",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo tarda en cicatrizar un implante",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "tarda",
+      "en",
+      "cicatrizar",
+      "un",
+      "implante"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo tarda un diseno de sonrisa",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "tarda",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo toma completar un tratamiento de rehabilitacion oral",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "toma",
+      "completar",
+      "un",
+      "tratamiento",
+      "de",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como aborda el area de endodoncia los problemas dentales",
+    "tokens": [
+      "como",
+      "aborda",
+      "el",
+      "area",
+      "de",
+      "endodoncia",
+      "los",
+      "problemas",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como debo cepillarme los dientes durante la ortodoncia",
+    "tokens": [
+      "como",
+      "debo",
+      "cepillarme",
+      "los",
+      "dientes",
+      "durante",
+      "la",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como debo cuidar mis dientes despues del tratamiento",
+    "tokens": [
+      "como",
+      "debo",
+      "cuidar",
+      "mis",
+      "dientes",
+      "despues",
+      "del",
+      "tratamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como debo limpiar y cuidar mis implantes dentales",
+    "tokens": [
+      "como",
+      "debo",
+      "limpiar",
+      "y",
+      "cuidar",
+      "mis",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como interviene la periodoncia en la salud bucal de los pacientes",
+    "tokens": [
+      "como",
+      "interviene",
+      "la",
+      "periodoncia",
+      "en",
+      "la",
+      "salud",
+      "bucal",
+      "de",
+      "los",
+      "pacientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se coloca un implante dental",
+    "tokens": [
+      "como",
+      "se",
+      "coloca",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se limpia y da mantenimiento a una protesis dental",
+    "tokens": [
+      "como",
+      "se",
+      "limpia",
+      "y",
+      "da",
+      "mantenimiento",
+      "a",
+      "una",
+      "protesis",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se realiza la valoracion para iniciar una rehabilitacion oral",
+    "tokens": [
+      "como",
+      "se",
+      "realiza",
+      "la",
+      "valoracion",
+      "para",
+      "iniciar",
+      "una",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se realiza la valoracion para saber si una persona puede recibir implantes dentales",
+    "tokens": [
+      "como",
+      "se",
+      "realiza",
+      "la",
+      "valoracion",
+      "para",
+      "saber",
+      "si",
+      "una",
+      "persona",
+      "puede",
+      "recibir",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se siente una protesis dental al masticar",
+    "tokens": [
+      "como",
+      "se",
+      "siente",
+      "una",
+      "protesis",
+      "dental",
+      "al",
+      "masticar"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "duele el procedimiento para colocar un implante dental",
+    "tokens": [
+      "duele",
+      "el",
+      "procedimiento",
+      "para",
+      "colocar",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "el blanqueamiento dental causa sensibilidad",
+    "tokens": [
+      "el",
+      "blanqueamiento",
+      "dental",
+      "causa",
+      "sensibilidad"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "el tratamiento de las enfermedades de las encias suele causar molestias",
+    "tokens": [
+      "el",
+      "tratamiento",
+      "de",
+      "las",
+      "enfermedades",
+      "de",
+      "las",
+      "encias",
+      "suele",
+      "causar",
+      "molestias"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que casos puede ser necesaria una endodoncia",
+    "tokens": [
+      "en",
+      "que",
+      "casos",
+      "puede",
+      "ser",
+      "necesaria",
+      "una",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que casos se utiliza la rehabilitacion oral",
+    "tokens": [
+      "en",
+      "que",
+      "casos",
+      "se",
+      "utiliza",
+      "la",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que consiste el area de odontologia estetica ofrecida por la doctora",
+    "tokens": [
+      "en",
+      "que",
+      "consiste",
+      "el",
+      "area",
+      "de",
+      "odontologia",
+      "estetica",
+      "ofrecida",
+      "por",
+      "la",
+      "doctora"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que consiste exactamente el tratamiento de implantes dentales",
+    "tokens": [
+      "en",
+      "que",
+      "consiste",
+      "exactamente",
+      "el",
+      "tratamiento",
+      "de",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que consiste un raspado y alisado radicular",
+    "tokens": [
+      "en",
+      "que",
+      "consiste",
+      "un",
+      "raspado",
+      "y",
+      "alisado",
+      "radicular"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "en que consiste una valoracion para saber si un diseno de sonrisa es adecuado",
+    "tokens": [
+      "en",
+      "que",
+      "consiste",
+      "una",
+      "valoracion",
+      "para",
+      "saber",
+      "si",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa",
+      "es",
+      "adecuado"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es dolorosa la limpieza dental",
+    "tokens": [
+      "es",
+      "dolorosa",
+      "la",
+      "limpieza",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es necesario tener las encias sanas antes del tratamiento",
+    "tokens": [
+      "es",
+      "necesario",
+      "tener",
+      "las",
+      "encias",
+      "sanas",
+      "antes",
+      "del",
+      "tratamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es normal sentir dolor despues de ajustar los brackets",
+    "tokens": [
+      "es",
+      "normal",
+      "sentir",
+      "dolor",
+      "despues",
+      "de",
+      "ajustar",
+      "los",
+      "brackets"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es normal sentir molestias despues de un ajuste de brackets",
+    "tokens": [
+      "es",
+      "normal",
+      "sentir",
+      "molestias",
+      "despues",
+      "de",
+      "un",
+      "ajuste",
+      "de",
+      "brackets"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es normal sentir molestias despues de una endodoncia",
+    "tokens": [
+      "es",
+      "normal",
+      "sentir",
+      "molestias",
+      "despues",
+      "de",
+      "una",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la clinica realiza extracciones de muelas del juicio o atiende urgencias dentales",
+    "tokens": [
+      "la",
+      "clinica",
+      "realiza",
+      "extracciones",
+      "de",
+      "muelas",
+      "del",
+      "juicio",
+      "o",
+      "atiende",
+      "urgencias",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la colocacion de un implante dental duele",
+    "tokens": [
+      "la",
+      "colocacion",
+      "de",
+      "un",
+      "implante",
+      "dental",
+      "duele"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la limpieza dental incluye algun tipo de blanqueamiento",
+    "tokens": [
+      "la",
+      "limpieza",
+      "dental",
+      "incluye",
+      "algun",
+      "tipo",
+      "de",
+      "blanqueamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la limpieza dental remueve el sarro acumulado",
+    "tokens": [
+      "la",
+      "limpieza",
+      "dental",
+      "remueve",
+      "el",
+      "sarro",
+      "acumulado"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la rehabilitacion oral contempla la reconstruccion de varios dientes danados",
+    "tokens": [
+      "la",
+      "rehabilitacion",
+      "oral",
+      "contempla",
+      "la",
+      "reconstruccion",
+      "de",
+      "varios",
+      "dientes",
+      "danados"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "la rehabilitacion oral requiere anestesia",
+    "tokens": [
+      "la",
+      "rehabilitacion",
+      "oral",
+      "requiere",
+      "anestesia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "las carillas dentales pueden corregir dientes manchados",
+    "tokens": [
+      "las",
+      "carillas",
+      "dentales",
+      "pueden",
+      "corregir",
+      "dientes",
+      "manchados"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "los implantes dentales son una opcion para reemplazar un diente perdido",
+    "tokens": [
+      "los",
+      "implantes",
+      "dentales",
+      "son",
+      "una",
+      "opcion",
+      "para",
+      "reemplazar",
+      "un",
+      "diente",
+      "perdido"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "por que es una ventaja que la clinica integre distintas areas odontologicas en un solo espacio",
+    "tokens": [
+      "por",
+      "que",
+      "es",
+      "una",
+      "ventaja",
+      "que",
+      "la",
+      "clinica",
+      "integre",
+      "distintas",
+      "areas",
+      "odontologicas",
+      "en",
+      "un",
+      "solo",
+      "espacio"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "por que un diente puede necesitar una corona despues de una endodoncia",
+    "tokens": [
+      "por",
+      "que",
+      "un",
+      "diente",
+      "puede",
+      "necesitar",
+      "una",
+      "corona",
+      "despues",
+      "de",
+      "una",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "puedo comer normalmente si tengo brackets",
+    "tokens": [
+      "puedo",
+      "comer",
+      "normalmente",
+      "si",
+      "tengo",
+      "brackets"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que abarca el area de rehabilitacion oral para los pacientes",
+    "tokens": [
+      "que",
+      "abarca",
+      "el",
+      "area",
+      "de",
+      "rehabilitacion",
+      "oral",
+      "para",
+      "los",
+      "pacientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que beneficios puede ofrecer la rehabilitacion oral",
+    "tokens": [
+      "que",
+      "beneficios",
+      "puede",
+      "ofrecer",
+      "la",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que cuidados debo tener despues de un diseno de sonrisa",
+    "tokens": [
+      "que",
+      "cuidados",
+      "debo",
+      "tener",
+      "despues",
+      "de",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que cuidados debo tener despues del tratamiento",
+    "tokens": [
+      "que",
+      "cuidados",
+      "debo",
+      "tener",
+      "despues",
+      "del",
+      "tratamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que cuidados se recomiendan despues de una limpieza dental",
+    "tokens": [
+      "que",
+      "cuidados",
+      "se",
+      "recomiendan",
+      "despues",
+      "de",
+      "una",
+      "limpieza",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que diferencia existe entre blanqueamiento dental y diseno de sonrisa",
+    "tokens": [
+      "que",
+      "diferencia",
+      "existe",
+      "entre",
+      "blanqueamiento",
+      "dental",
+      "y",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que diferencia hay entre brackets metalicos y esteticos",
+    "tokens": [
+      "que",
+      "diferencia",
+      "hay",
+      "entre",
+      "brackets",
+      "metalicos",
+      "y",
+      "esteticos"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que diferencia hay entre un implante y una protesis removible",
+    "tokens": [
+      "que",
+      "diferencia",
+      "hay",
+      "entre",
+      "un",
+      "implante",
+      "y",
+      "una",
+      "protesis",
+      "removible"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que diferencia hay entre un puente dental y un implante dental",
+    "tokens": [
+      "que",
+      "diferencia",
+      "hay",
+      "entre",
+      "un",
+      "puente",
+      "dental",
+      "y",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que diferencias existen entre los alineadores transparentes y los brackets tradicionales",
+    "tokens": [
+      "que",
+      "diferencias",
+      "existen",
+      "entre",
+      "los",
+      "alineadores",
+      "transparentes",
+      "y",
+      "los",
+      "brackets",
+      "tradicionales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que efecto puede tener un diseno de sonrisa sobre los dientes naturales",
+    "tokens": [
+      "que",
+      "efecto",
+      "puede",
+      "tener",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa",
+      "sobre",
+      "los",
+      "dientes",
+      "naturales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es el diseno de sonrisa y que procedimientos engloba",
+    "tokens": [
+      "que",
+      "es",
+      "el",
+      "diseno",
+      "de",
+      "sonrisa",
+      "y",
+      "que",
+      "procedimientos",
+      "engloba"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es el diseno de sonrisa",
+    "tokens": [
+      "que",
+      "es",
+      "el",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es la gingivitis y como se atiende en el consultorio",
+    "tokens": [
+      "que",
+      "es",
+      "la",
+      "gingivitis",
+      "y",
+      "como",
+      "se",
+      "atiende",
+      "en",
+      "el",
+      "consultorio"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es la ortodoncia",
+    "tokens": [
+      "que",
+      "es",
+      "la",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es la periodontitis y cuales son sus riesgos para la salud dental",
+    "tokens": [
+      "que",
+      "es",
+      "la",
+      "periodontitis",
+      "y",
+      "cuales",
+      "son",
+      "sus",
+      "riesgos",
+      "para",
+      "la",
+      "salud",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es la rehabilitacion oral y a quien esta dirigida",
+    "tokens": [
+      "que",
+      "es",
+      "la",
+      "rehabilitacion",
+      "oral",
+      "y",
+      "a",
+      "quien",
+      "esta",
+      "dirigida"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es la rehabilitacion oral",
+    "tokens": [
+      "que",
+      "es",
+      "la",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es un implante dental",
+    "tokens": [
+      "que",
+      "es",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que es una endodoncia",
+    "tokens": [
+      "que",
+      "es",
+      "una",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que funcion cumple la implantologia dentro de las opciones de la clinica",
+    "tokens": [
+      "que",
+      "funcion",
+      "cumple",
+      "la",
+      "implantologia",
+      "dentro",
+      "de",
+      "las",
+      "opciones",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que informacion ofrece la clinica sobre el sangrado de encias y la atencion periodontal",
+    "tokens": [
+      "que",
+      "informacion",
+      "ofrece",
+      "la",
+      "clinica",
+      "sobre",
+      "el",
+      "sangrado",
+      "de",
+      "encias",
+      "y",
+      "la",
+      "atencion",
+      "periodontal"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que informacion ofrecen sobre caries profundas o expuestas",
+    "tokens": [
+      "que",
+      "informacion",
+      "ofrecen",
+      "sobre",
+      "caries",
+      "profundas",
+      "o",
+      "expuestas"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que materiales se utilizan para reconstruir los dientes",
+    "tokens": [
+      "que",
+      "materiales",
+      "se",
+      "utilizan",
+      "para",
+      "reconstruir",
+      "los",
+      "dientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que opciones de ortodoncia existen para corregir la posicion de los dientes",
+    "tokens": [
+      "que",
+      "opciones",
+      "de",
+      "ortodoncia",
+      "existen",
+      "para",
+      "corregir",
+      "la",
+      "posicion",
+      "de",
+      "los",
+      "dientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que opciones esteticas ofrece la clinica para mejorar la apariencia de los dientes",
+    "tokens": [
+      "que",
+      "opciones",
+      "esteticas",
+      "ofrece",
+      "la",
+      "clinica",
+      "para",
+      "mejorar",
+      "la",
+      "apariencia",
+      "de",
+      "los",
+      "dientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que opciones existen para reemplazar dientes perdidos",
+    "tokens": [
+      "que",
+      "opciones",
+      "existen",
+      "para",
+      "reemplazar",
+      "dientes",
+      "perdidos"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que opciones se valoran cuando no hay suficiente hueso para colocar un implante",
+    "tokens": [
+      "que",
+      "opciones",
+      "se",
+      "valoran",
+      "cuando",
+      "no",
+      "hay",
+      "suficiente",
+      "hueso",
+      "para",
+      "colocar",
+      "un",
+      "implante"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que otros servicios dentales ofrecen ademas de los tratamientos principales",
+    "tokens": [
+      "que",
+      "otros",
+      "servicios",
+      "dentales",
+      "ofrecen",
+      "ademas",
+      "de",
+      "los",
+      "tratamientos",
+      "principales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que padecimientos atiende la periodoncia",
+    "tokens": [
+      "que",
+      "padecimientos",
+      "atiende",
+      "la",
+      "periodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que problemas dentales se pueden atender mediante rehabilitacion oral",
+    "tokens": [
+      "que",
+      "problemas",
+      "dentales",
+      "se",
+      "pueden",
+      "atender",
+      "mediante",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que problemas pueden tratar los alineadores transparentes",
+    "tokens": [
+      "que",
+      "problemas",
+      "pueden",
+      "tratar",
+      "los",
+      "alineadores",
+      "transparentes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que procedimientos puede incluir una rehabilitacion oral",
+    "tokens": [
+      "que",
+      "procedimientos",
+      "puede",
+      "incluir",
+      "una",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que procedimientos se realizan en el area de ortodoncia",
+    "tokens": [
+      "que",
+      "procedimientos",
+      "se",
+      "realizan",
+      "en",
+      "el",
+      "area",
+      "de",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que recomendaciones generales hay si se cae o se afloja un bracket",
+    "tokens": [
+      "que",
+      "recomendaciones",
+      "generales",
+      "hay",
+      "si",
+      "se",
+      "cae",
+      "o",
+      "se",
+      "afloja",
+      "un",
+      "bracket"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que riesgos existen al colocar un implante dental",
+    "tokens": [
+      "que",
+      "riesgos",
+      "existen",
+      "al",
+      "colocar",
+      "un",
+      "implante",
+      "dental"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que se recomienda hacer si una protesis dental se rompe o se afloja",
+    "tokens": [
+      "que",
+      "se",
+      "recomienda",
+      "hacer",
+      "si",
+      "una",
+      "protesis",
+      "dental",
+      "se",
+      "rompe",
+      "o",
+      "se",
+      "afloja"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que servicios comprende la odontologia general dentro de la clinica",
+    "tokens": [
+      "que",
+      "servicios",
+      "comprende",
+      "la",
+      "odontologia",
+      "general",
+      "dentro",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que sucede si no trato una infeccion en la raiz del diente",
+    "tokens": [
+      "que",
+      "sucede",
+      "si",
+      "no",
+      "trato",
+      "una",
+      "infeccion",
+      "en",
+      "la",
+      "raiz",
+      "del",
+      "diente"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que sucede si no utilizo los retenedores despues de la ortodoncia",
+    "tokens": [
+      "que",
+      "sucede",
+      "si",
+      "no",
+      "utilizo",
+      "los",
+      "retenedores",
+      "despues",
+      "de",
+      "la",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que tipos de ortodoncia manejan como brackets metalicos esteticos o alineadores",
+    "tokens": [
+      "que",
+      "tipos",
+      "de",
+      "ortodoncia",
+      "manejan",
+      "como",
+      "brackets",
+      "metalicos",
+      "esteticos",
+      "o",
+      "alineadores"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que tipos de protesis dentales existen como fijas y removibles",
+    "tokens": [
+      "que",
+      "tipos",
+      "de",
+      "protesis",
+      "dentales",
+      "existen",
+      "como",
+      "fijas",
+      "y",
+      "removibles"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que tratamientos se utilizan para recuperar dientes danados",
+    "tokens": [
+      "que",
+      "tratamientos",
+      "se",
+      "utilizan",
+      "para",
+      "recuperar",
+      "dientes",
+      "danados"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "se puede realizar una simulacion previa de un diseno de sonrisa",
+    "tokens": [
+      "se",
+      "puede",
+      "realizar",
+      "una",
+      "simulacion",
+      "previa",
+      "de",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "se utilizan carillas dentales durante un diseno de sonrisa",
+    "tokens": [
+      "se",
+      "utilizan",
+      "carillas",
+      "dentales",
+      "durante",
+      "un",
+      "diseno",
+      "de",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "tienen opciones de financiamiento o meses sin intereses para implantes dentales",
+    "tokens": [
+      "tienen",
+      "opciones",
+      "de",
+      "financiamiento",
+      "o",
+      "meses",
+      "sin",
+      "intereses",
+      "para",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "una caries profunda puede danar el nervio del diente",
+    "tokens": [
+      "una",
+      "caries",
+      "profunda",
+      "puede",
+      "danar",
+      "el",
+      "nervio",
+      "del",
+      "diente"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "una endodoncia puede evitar la extraccion de un diente",
+    "tokens": [
+      "una",
+      "endodoncia",
+      "puede",
+      "evitar",
+      "la",
+      "extraccion",
+      "de",
+      "un",
+      "diente"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cual es el enfoque de atencion que rige la practica odontologica de la doctora",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "enfoque",
+      "de",
+      "atencion",
+      "que",
+      "rige",
+      "la",
+      "practica",
+      "odontologica",
+      "de",
+      "la",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "cual es el nombre completo de la doctora fundadora de la clinica",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "nombre",
+      "completo",
+      "de",
+      "la",
+      "doctora",
+      "fundadora",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "cual es el numero oficial de su cedula profesional",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "numero",
+      "oficial",
+      "de",
+      "su",
+      "cedula",
+      "profesional"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "cual es el objetivo principal del acompanamiento durante el proceso de atencion",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "objetivo",
+      "principal",
+      "del",
+      "acompanamiento",
+      "durante",
+      "el",
+      "proceso",
+      "de",
+      "atencion"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como ayuda el espacio fisico a brindar una experiencia mas comoda a los pacientes",
+    "tokens": [
+      "como",
+      "ayuda",
+      "el",
+      "espacio",
+      "fisico",
+      "a",
+      "brindar",
+      "una",
+      "experiencia",
+      "mas",
+      "comoda",
+      "a",
+      "los",
+      "pacientes"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como busca generar confianza la metodologia de trabajo desde la primera consulta",
+    "tokens": [
+      "como",
+      "busca",
+      "generar",
+      "confianza",
+      "la",
+      "metodologia",
+      "de",
+      "trabajo",
+      "desde",
+      "la",
+      "primera",
+      "consulta"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como contribuyen las instalaciones equipadas a la seguridad y comodidad de la atencion",
+    "tokens": [
+      "como",
+      "contribuyen",
+      "las",
+      "instalaciones",
+      "equipadas",
+      "a",
+      "la",
+      "seguridad",
+      "y",
+      "comodidad",
+      "de",
+      "la",
+      "atencion"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como define la doctora su compromiso principal con los pacientes",
+    "tokens": [
+      "como",
+      "define",
+      "la",
+      "doctora",
+      "su",
+      "compromiso",
+      "principal",
+      "con",
+      "los",
+      "pacientes"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como favorecen las instalaciones una experiencia comoda durante las valoraciones",
+    "tokens": [
+      "como",
+      "favorecen",
+      "las",
+      "instalaciones",
+      "una",
+      "experiencia",
+      "comoda",
+      "durante",
+      "las",
+      "valoraciones"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como ha adaptado su practica profesional ante las necesidades de sus pacientes",
+    "tokens": [
+      "como",
+      "ha",
+      "adaptado",
+      "su",
+      "practica",
+      "profesional",
+      "ante",
+      "las",
+      "necesidades",
+      "de",
+      "sus",
+      "pacientes"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como influye la formacion academica de la doctora en la confianza de sus pacientes",
+    "tokens": [
+      "como",
+      "influye",
+      "la",
+      "formacion",
+      "academica",
+      "de",
+      "la",
+      "doctora",
+      "en",
+      "la",
+      "confianza",
+      "de",
+      "sus",
+      "pacientes"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como inicia la atencion de un paciente segun la filosofia de la clinica",
+    "tokens": [
+      "como",
+      "inicia",
+      "la",
+      "atencion",
+      "de",
+      "un",
+      "paciente",
+      "segun",
+      "la",
+      "filosofia",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como muestra la doctora su trayectoria en plataformas publicas de salud",
+    "tokens": [
+      "como",
+      "muestra",
+      "la",
+      "doctora",
+      "su",
+      "trayectoria",
+      "en",
+      "plataformas",
+      "publicas",
+      "de",
+      "salud"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como respalda la experiencia de la doctora su practica profesional",
+    "tokens": [
+      "como",
+      "respalda",
+      "la",
+      "experiencia",
+      "de",
+      "la",
+      "doctora",
+      "su",
+      "practica",
+      "profesional"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como se describen las instalaciones de la clinica para recibir a los pacientes",
+    "tokens": [
+      "como",
+      "se",
+      "describen",
+      "las",
+      "instalaciones",
+      "de",
+      "la",
+      "clinica",
+      "para",
+      "recibir",
+      "a",
+      "los",
+      "pacientes"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como se ha desarrollado la trayectoria profesional de la doctora a lo largo de los anos",
+    "tokens": [
+      "como",
+      "se",
+      "ha",
+      "desarrollado",
+      "la",
+      "trayectoria",
+      "profesional",
+      "de",
+      "la",
+      "doctora",
+      "a",
+      "lo",
+      "largo",
+      "de",
+      "los",
+      "anos"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como se integra el diseno del consultorio con la profesionalidad de la atencion",
+    "tokens": [
+      "como",
+      "se",
+      "integra",
+      "el",
+      "diseno",
+      "del",
+      "consultorio",
+      "con",
+      "la",
+      "profesionalidad",
+      "de",
+      "la",
+      "atencion"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como se realiza el seguimiento de la evolucion del tratamiento",
+    "tokens": [
+      "como",
+      "se",
+      "realiza",
+      "el",
+      "seguimiento",
+      "de",
+      "la",
+      "evolucion",
+      "del",
+      "tratamiento"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como se refleja la experiencia clinica de la doctora en su forma de trabajo",
+    "tokens": [
+      "como",
+      "se",
+      "refleja",
+      "la",
+      "experiencia",
+      "clinica",
+      "de",
+      "la",
+      "doctora",
+      "en",
+      "su",
+      "forma",
+      "de",
+      "trabajo"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "de que institucion educativa se graduo la doctora",
+    "tokens": [
+      "de",
+      "que",
+      "institucion",
+      "educativa",
+      "se",
+      "graduo",
+      "la",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "de que manera la experiencia de la doctora se refleja en la atencion integral",
+    "tokens": [
+      "de",
+      "que",
+      "manera",
+      "la",
+      "experiencia",
+      "de",
+      "la",
+      "doctora",
+      "se",
+      "refleja",
+      "en",
+      "la",
+      "atencion",
+      "integral"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "de que manera la filosofia busca equilibrar la salud funcional con la estetica dental",
+    "tokens": [
+      "de",
+      "que",
+      "manera",
+      "la",
+      "filosofia",
+      "busca",
+      "equilibrar",
+      "la",
+      "salud",
+      "funcional",
+      "con",
+      "la",
+      "estetica",
+      "dental"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "en que ano fue registrada la cedula profesional de la doctora",
+    "tokens": [
+      "en",
+      "que",
+      "ano",
+      "fue",
+      "registrada",
+      "la",
+      "cedula",
+      "profesional",
+      "de",
+      "la",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "en que ciudad y estado se localiza la practica profesional de la doctora",
+    "tokens": [
+      "en",
+      "que",
+      "ciudad",
+      "y",
+      "estado",
+      "se",
+      "localiza",
+      "la",
+      "practica",
+      "profesional",
+      "de",
+      "la",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "en que consisten los pilares de atencion personalizada y vision integral",
+    "tokens": [
+      "en",
+      "que",
+      "consisten",
+      "los",
+      "pilares",
+      "de",
+      "atencion",
+      "personalizada",
+      "y",
+      "vision",
+      "integral"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "en que plataformas de verificacion medica aparece registrada su trayectoria",
+    "tokens": [
+      "en",
+      "que",
+      "plataformas",
+      "de",
+      "verificacion",
+      "medica",
+      "aparece",
+      "registrada",
+      "su",
+      "trayectoria"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "por que es importante explicar las alternativas de tratamiento antes de iniciar",
+    "tokens": [
+      "por",
+      "que",
+      "es",
+      "importante",
+      "explicar",
+      "las",
+      "alternativas",
+      "de",
+      "tratamiento",
+      "antes",
+      "de",
+      "iniciar"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "por que la clinica considera que cada sonrisa es unica y requiere atencion diferente",
+    "tokens": [
+      "por",
+      "que",
+      "la",
+      "clinica",
+      "considera",
+      "que",
+      "cada",
+      "sonrisa",
+      "es",
+      "unica",
+      "y",
+      "requiere",
+      "atencion",
+      "diferente"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "por que la trayectoria de la doctora forma parte de la seccion nosotros",
+    "tokens": [
+      "por",
+      "que",
+      "la",
+      "trayectoria",
+      "de",
+      "la",
+      "doctora",
+      "forma",
+      "parte",
+      "de",
+      "la",
+      "seccion",
+      "nosotros"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "por que son importantes las areas de recepcion e interiores comodos en un consultorio dental",
+    "tokens": [
+      "por",
+      "que",
+      "son",
+      "importantes",
+      "las",
+      "areas",
+      "de",
+      "recepcion",
+      "e",
+      "interiores",
+      "comodos",
+      "en",
+      "un",
+      "consultorio",
+      "dental"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que especialidad o titulo principal ostenta la dra janet maldonado",
+    "tokens": [
+      "que",
+      "especialidad",
+      "o",
+      "titulo",
+      "principal",
+      "ostenta",
+      "la",
+      "dra",
+      "janet",
+      "maldonado"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que importancia tiene la experiencia profesional en la atencion odontologica",
+    "tokens": [
+      "que",
+      "importancia",
+      "tiene",
+      "la",
+      "experiencia",
+      "profesional",
+      "en",
+      "la",
+      "atencion",
+      "odontologica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que importancia tiene ofrecer informacion clara y transparente al paciente",
+    "tokens": [
+      "que",
+      "importancia",
+      "tiene",
+      "ofrecer",
+      "informacion",
+      "clara",
+      "y",
+      "transparente",
+      "al",
+      "paciente"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que impresion visual busca transmitir la clinica a quienes visitan sus instalaciones",
+    "tokens": [
+      "que",
+      "impresion",
+      "visual",
+      "busca",
+      "transmitir",
+      "la",
+      "clinica",
+      "a",
+      "quienes",
+      "visitan",
+      "sus",
+      "instalaciones"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que informacion existe sobre el registro profesional de la doctora",
+    "tokens": [
+      "que",
+      "informacion",
+      "existe",
+      "sobre",
+      "el",
+      "registro",
+      "profesional",
+      "de",
+      "la",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que muestran las instalaciones sobre el espacio y la atencion de la clinica",
+    "tokens": [
+      "que",
+      "muestran",
+      "las",
+      "instalaciones",
+      "sobre",
+      "el",
+      "espacio",
+      "y",
+      "la",
+      "atencion",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que significa que la filosofia de la clinica este centrada en cada paciente",
+    "tokens": [
+      "que",
+      "significa",
+      "que",
+      "la",
+      "filosofia",
+      "de",
+      "la",
+      "clinica",
+      "este",
+      "centrada",
+      "en",
+      "cada",
+      "paciente"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que tipo de ambiente busca ofrecer el espacio fisico de la clinica",
+    "tokens": [
+      "que",
+      "tipo",
+      "de",
+      "ambiente",
+      "busca",
+      "ofrecer",
+      "el",
+      "espacio",
+      "fisico",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que tipo de atencion ofrece habitualmente en su practica en oaxaca",
+    "tokens": [
+      "que",
+      "tipo",
+      "de",
+      "atencion",
+      "ofrece",
+      "habitualmente",
+      "en",
+      "su",
+      "practica",
+      "en",
+      "oaxaca"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que areas conforman las instalaciones de la clinica",
+    "tokens": [
+      "que",
+      "areas",
+      "conforman",
+      "las",
+      "instalaciones",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "dame el telefono del consultorio",
+    "tokens": [
+      "dame",
+      "el",
+      "telefono",
+      "del",
+      "consultorio"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "me duele mucho una muela como los contacto ahora",
+    "tokens": [
+      "me",
+      "duele",
+      "mucho",
+      "una",
+      "muela",
+      "como",
+      "los",
+      "contacto",
+      "ahora"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "necesito una cita para esta semana",
+    "tokens": [
+      "necesito",
+      "una",
+      "cita",
+      "para",
+      "esta",
+      "semana"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero agendar una cita",
+    "tokens": [
+      "quiero",
+      "agendar",
+      "una",
+      "cita"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero contactar a la clinica",
+    "tokens": [
+      "quiero",
+      "contactar",
+      "a",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero enviar un correo a la clinica",
+    "tokens": [
+      "quiero",
+      "enviar",
+      "un",
+      "correo",
+      "a",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero hablar por telefono con la clinica",
+    "tokens": [
+      "quiero",
+      "hablar",
+      "por",
+      "telefono",
+      "con",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero la ruta para llegar desde mi casa",
+    "tokens": [
+      "quiero",
+      "la",
+      "ruta",
+      "para",
+      "llegar",
+      "desde",
+      "mi",
+      "casa"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero mandar un mensaje por whatsapp",
+    "tokens": [
+      "quiero",
+      "mandar",
+      "un",
+      "mensaje",
+      "por",
+      "whatsapp"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero ver el mapa de la clinica",
+    "tokens": [
+      "quiero",
+      "ver",
+      "el",
+      "mapa",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "quiero ver los datos de contacto",
+    "tokens": [
+      "quiero",
+      "ver",
+      "los",
+      "datos",
+      "de",
+      "contacto"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "se me rompio un diente a que numero llamo",
+    "tokens": [
+      "se",
+      "me",
+      "rompio",
+      "un",
+      "diente",
+      "a",
+      "que",
+      "numero",
+      "llamo"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tengo una emergencia dental a quien llamo",
+    "tokens": [
+      "tengo",
+      "una",
+      "emergencia",
+      "dental",
+      "a",
+      "quien",
+      "llamo"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "a que correo puedo escribirles",
+    "tokens": [
+      "a",
+      "que",
+      "correo",
+      "puedo",
+      "escribirles"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "a que hora abren",
+    "tokens": [
+      "a",
+      "que",
+      "hora",
+      "abren"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "a que numero puedo llamar",
+    "tokens": [
+      "a",
+      "que",
+      "numero",
+      "puedo",
+      "llamar"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "abren los sabados",
+    "tokens": [
+      "abren",
+      "los",
+      "sabados"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "atienden los domingos",
+    "tokens": [
+      "atienden",
+      "los",
+      "domingos"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "atienden urgencias",
+    "tokens": [
+      "atienden",
+      "urgencias"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cerca de que estacion o avenida estan",
+    "tokens": [
+      "cerca",
+      "de",
+      "que",
+      "estacion",
+      "o",
+      "avenida",
+      "estan"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cual es el whatsapp de la clinica",
+    "tokens": [
+      "cual",
+      "es",
+      "el",
+      "whatsapp",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cual es la direccion de la clinica",
+    "tokens": [
+      "cual",
+      "es",
+      "la",
+      "direccion",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cual es su correo electronico",
+    "tokens": [
+      "cual",
+      "es",
+      "su",
+      "correo",
+      "electronico"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cual es su horario de atencion",
+    "tokens": [
+      "cual",
+      "es",
+      "su",
+      "horario",
+      "de",
+      "atencion"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cual es su numero de telefono",
+    "tokens": [
+      "cual",
+      "es",
+      "su",
+      "numero",
+      "de",
+      "telefono"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cuales son sus medios de contacto",
+    "tokens": [
+      "cuales",
+      "son",
+      "sus",
+      "medios",
+      "de",
+      "contacto"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "cuales son sus redes sociales",
+    "tokens": [
+      "cuales",
+      "son",
+      "sus",
+      "redes",
+      "sociales"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como contacto a la doctora para una consulta",
+    "tokens": [
+      "como",
+      "contacto",
+      "a",
+      "la",
+      "doctora",
+      "para",
+      "una",
+      "consulta"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como llego a la clinica",
+    "tokens": [
+      "como",
+      "llego",
+      "a",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como puedo apartar una cita",
+    "tokens": [
+      "como",
+      "puedo",
+      "apartar",
+      "una",
+      "cita"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como puedo comunicarme con la clinica",
+    "tokens": [
+      "como",
+      "puedo",
+      "comunicarme",
+      "con",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como puedo seguir a la clinica en redes",
+    "tokens": [
+      "como",
+      "puedo",
+      "seguir",
+      "a",
+      "la",
+      "clinica",
+      "en",
+      "redes"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "donde estan ubicados",
+    "tokens": [
+      "donde",
+      "estan",
+      "ubicados"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "donde se encuentra la clinica",
+    "tokens": [
+      "donde",
+      "se",
+      "encuentra",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "en que ciudad queda el consultorio",
+    "tokens": [
+      "en",
+      "que",
+      "ciudad",
+      "queda",
+      "el",
+      "consultorio"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "en que colonia estan",
+    "tokens": [
+      "en",
+      "que",
+      "colonia",
+      "estan"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "hasta que hora atienden",
+    "tokens": [
+      "hasta",
+      "que",
+      "hora",
+      "atienden"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "hay alguna referencia para encontrar la clinica",
+    "tokens": [
+      "hay",
+      "alguna",
+      "referencia",
+      "para",
+      "encontrar",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "hay donde estacionarse cerca de la clinica",
+    "tokens": [
+      "hay",
+      "donde",
+      "estacionarse",
+      "cerca",
+      "de",
+      "la",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "la entrada de la clinica tiene acceso para silla de ruedas",
+    "tokens": [
+      "la",
+      "entrada",
+      "de",
+      "la",
+      "clinica",
+      "tiene",
+      "acceso",
+      "para",
+      "silla",
+      "de",
+      "ruedas"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "puedo escribirles por whatsapp",
+    "tokens": [
+      "puedo",
+      "escribirles",
+      "por",
+      "whatsapp"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "puedo mandarles mis estudios por email",
+    "tokens": [
+      "puedo",
+      "mandarles",
+      "mis",
+      "estudios",
+      "por",
+      "email"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "que transporte publico me deja cerca del consultorio",
+    "tokens": [
+      "que",
+      "transporte",
+      "publico",
+      "me",
+      "deja",
+      "cerca",
+      "del",
+      "consultorio"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "se puede agendar cita en linea",
+    "tokens": [
+      "se",
+      "puede",
+      "agendar",
+      "cita",
+      "en",
+      "linea"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tienen facebook",
+    "tokens": [
+      "tienen",
+      "facebook"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tienen instagram",
+    "tokens": [
+      "tienen",
+      "instagram"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tienen whatsapp",
+    "tokens": [
+      "tienen",
+      "whatsapp"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tienen estacionamiento",
+    "tokens": [
+      "tienen",
+      "estacionamiento"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "tienen telefono fijo",
+    "tokens": [
+      "tienen",
+      "telefono",
+      "fijo"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "trabajan en dias festivos",
+    "tokens": [
+      "trabajan",
+      "en",
+      "dias",
+      "festivos"
+    ],
+    "dominio": "contacto"
+  }
+]

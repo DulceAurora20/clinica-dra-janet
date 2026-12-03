@@ -1,0 +1,8 @@
+{
+  "name": "entrenamiento-pln-clinica",
+  "private": true,
+  "description": "Practica de PLN: preparacion de datos y entrenamiento de la red neuronal (TensorFlow.js)",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}

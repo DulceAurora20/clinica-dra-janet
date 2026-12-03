@@ -1,0 +1,481 @@
+[
+  {
+    "pregunta": "en que consiste exactamente el tratamiento de implantes dentales",
+    "tokens": [
+      "que",
+      "consiste",
+      "exactamente",
+      "tratamiento",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cada cuanto tiempo se recomienda una valoracion de las encias",
+    "tokens": [
+      "cada",
+      "cuanto",
+      "tiempo",
+      "recomienda",
+      "valoracion",
+      "encias"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cada cuanto tiempo se recomienda realizar una limpieza dental profesional",
+    "tokens": [
+      "cada",
+      "cuanto",
+      "tiempo",
+      "recomienda",
+      "realizar",
+      "limpieza",
+      "dental",
+      "profesional"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "de que manera la experiencia de la doctora se refleja en la atencion integral",
+    "tokens": [
+      "que",
+      "manera",
+      "experiencia",
+      "doctora",
+      "refleja",
+      "atencion",
+      "integral"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que es la rehabilitacion oral y a quien esta dirigida",
+    "tokens": [
+      "que",
+      "rehabilitacion",
+      "oral",
+      "quien",
+      "esta",
+      "dirigida"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tarda la elaboracion de una protesis dental personalizada",
+    "tokens": [
+      "cuanto",
+      "tarda",
+      "elaboracion",
+      "protesis",
+      "dental",
+      "personalizada"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que otros servicios dentales ofrecen ademas de los tratamientos principales",
+    "tokens": [
+      "que",
+      "otros",
+      "servicios",
+      "dentales",
+      "ofrecen",
+      "ademas",
+      "tratamientos",
+      "principales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto tiempo toma completar un tratamiento de rehabilitacion oral",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "toma",
+      "completar",
+      "tratamiento",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como debo cuidar mis dientes despues del tratamiento",
+    "tokens": [
+      "como",
+      "debo",
+      "cuidar",
+      "mis",
+      "dientes",
+      "despues",
+      "tratamiento"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "tienen facebook",
+    "tokens": [
+      "tienen",
+      "facebook"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "que efecto puede tener un diseno de sonrisa sobre los dientes naturales",
+    "tokens": [
+      "que",
+      "efecto",
+      "puede",
+      "tener",
+      "diseno",
+      "sonrisa",
+      "sobre",
+      "dientes",
+      "naturales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "cuanto cuestan los implantes dentales",
+    "tokens": [
+      "cuanto",
+      "cuestan",
+      "implantes",
+      "dentales"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se ha desarrollado la trayectoria profesional de la doctora a lo largo de los anos",
+    "tokens": [
+      "como",
+      "ha",
+      "desarrollado",
+      "trayectoria",
+      "profesional",
+      "doctora",
+      "lo",
+      "largo",
+      "anos"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "a que edad se recomienda realizar una primera valoracion de ortodoncia",
+    "tokens": [
+      "que",
+      "edad",
+      "recomienda",
+      "realizar",
+      "primera",
+      "valoracion",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que recomendaciones generales hay si se cae o se afloja un bracket",
+    "tokens": [
+      "que",
+      "recomendaciones",
+      "generales",
+      "hay",
+      "si",
+      "cae",
+      "afloja",
+      "bracket"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "quiero ver el mapa de la clinica",
+    "tokens": [
+      "quiero",
+      "ver",
+      "mapa",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como busca generar confianza la metodologia de trabajo desde la primera consulta",
+    "tokens": [
+      "como",
+      "busca",
+      "generar",
+      "confianza",
+      "metodologia",
+      "trabajo",
+      "desde",
+      "primera",
+      "consulta"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "me duele mucho una muela como los contacto ahora",
+    "tokens": [
+      "me",
+      "duele",
+      "mucho",
+      "muela",
+      "como",
+      "contacto",
+      "ahora"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "que sucede si no trato una infeccion en la raiz del diente",
+    "tokens": [
+      "que",
+      "sucede",
+      "si",
+      "no",
+      "trato",
+      "infeccion",
+      "raiz",
+      "diente"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "de que institucion educativa se graduo la doctora",
+    "tokens": [
+      "que",
+      "institucion",
+      "educativa",
+      "graduo",
+      "doctora"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "quiero ver los datos de contacto",
+    "tokens": [
+      "quiero",
+      "ver",
+      "datos",
+      "contacto"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "hasta que hora atienden",
+    "tokens": [
+      "hasta",
+      "que",
+      "hora",
+      "atienden"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "que beneficios puede ofrecer la rehabilitacion oral",
+    "tokens": [
+      "que",
+      "beneficios",
+      "puede",
+      "ofrecer",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "que opciones existen para reemplazar dientes perdidos",
+    "tokens": [
+      "que",
+      "opciones",
+      "existen",
+      "reemplazar",
+      "dientes",
+      "perdidos"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "hay donde estacionarse cerca de la clinica",
+    "tokens": [
+      "hay",
+      "donde",
+      "estacionarse",
+      "cerca",
+      "clinica"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "que es la gingivitis y como se atiende en el consultorio",
+    "tokens": [
+      "que",
+      "gingivitis",
+      "como",
+      "atiende",
+      "consultorio"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "por que la trayectoria de la doctora forma parte de la seccion nosotros",
+    "tokens": [
+      "que",
+      "trayectoria",
+      "doctora",
+      "forma",
+      "parte",
+      "seccion",
+      "nosotros"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "que es la ortodoncia",
+    "tokens": [
+      "que",
+      "ortodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "a que correo puedo escribirles",
+    "tokens": [
+      "que",
+      "correo",
+      "puedo",
+      "escribirles"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "la entrada de la clinica tiene acceso para silla de ruedas",
+    "tokens": [
+      "entrada",
+      "clinica",
+      "tiene",
+      "acceso",
+      "silla",
+      "ruedas"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "como se integra el diseno del consultorio con la profesionalidad de la atencion",
+    "tokens": [
+      "como",
+      "integra",
+      "diseno",
+      "consultorio",
+      "profesionalidad",
+      "atencion"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "se puede realizar una simulacion previa de un diseno de sonrisa",
+    "tokens": [
+      "puede",
+      "realizar",
+      "simulacion",
+      "previa",
+      "diseno",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "es normal sentir molestias despues de una endodoncia",
+    "tokens": [
+      "normal",
+      "sentir",
+      "molestias",
+      "despues",
+      "endodoncia"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "dame el telefono del consultorio",
+    "tokens": [
+      "dame",
+      "telefono",
+      "consultorio"
+    ],
+    "dominio": "contacto"
+  },
+  {
+    "pregunta": "en que plataformas de verificacion medica aparece registrada su trayectoria",
+    "tokens": [
+      "que",
+      "plataformas",
+      "verificacion",
+      "medica",
+      "aparece",
+      "registrada",
+      "trayectoria"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "como interviene la periodoncia en la salud bucal de los pacientes",
+    "tokens": [
+      "como",
+      "interviene",
+      "periodoncia",
+      "salud",
+      "bucal",
+      "pacientes"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como se realiza la valoracion para iniciar una rehabilitacion oral",
+    "tokens": [
+      "como",
+      "realiza",
+      "valoracion",
+      "iniciar",
+      "rehabilitacion",
+      "oral"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como favorecen las instalaciones una experiencia comoda durante las valoraciones",
+    "tokens": [
+      "como",
+      "favorecen",
+      "instalaciones",
+      "experiencia",
+      "comoda",
+      "durante",
+      "valoraciones"
+    ],
+    "dominio": "nosotros"
+  },
+  {
+    "pregunta": "cuanto tiempo pueden mantenerse los resultados de un diseno de sonrisa",
+    "tokens": [
+      "cuanto",
+      "tiempo",
+      "pueden",
+      "mantenerse",
+      "resultados",
+      "diseno",
+      "sonrisa"
+    ],
+    "dominio": "servicios"
+  },
+  {
+    "pregunta": "como contacto a la doctora para una consulta",
+    "tokens": [
+      "como",
+      "contacto",
+      "doctora",
+      "consulta"
+    ],
+    "dominio": "contacto"
+  }
+]
